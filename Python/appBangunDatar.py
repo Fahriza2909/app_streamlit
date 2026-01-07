@@ -26,6 +26,8 @@ elif menu == 'Luas segitiga':
     if st.button('Hitung Luas Segitiga'):
         luas = luas_segitiga(alas, tinggi)
         st.success(f'Luas Segitiga adalah: {luas}')
+
 elif menu == 'Luas Lingkaran':
     st.write('Menghitung Luas Lingkaran')
+    
 
